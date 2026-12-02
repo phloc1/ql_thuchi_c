@@ -1,0 +1,17 @@
+# File biên dịch và file tạm của Dev-C++ 5.11 / MinGW
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.def
+*.dll
+*.layout
+*.depend
+Makefile.win
+
+# File tạm của trình soạn thảo / hệ điều hành
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
